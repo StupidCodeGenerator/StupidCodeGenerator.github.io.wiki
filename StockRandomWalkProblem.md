@@ -7,3 +7,12 @@ And each step's decrease will encourage more people sell there stock and will ca
 
 The way to prove that is just check if the stock price still normally distributed by given pre-step's price. If so, the 
 stock may be really a random walk problem, and I should study that kind of knowledge to solve the stock price's problem.
+
+So I counted the probability of increase after one given increase(5%), and it's still normal distribution. Even when I
+counted the increase after 3 given increase the stock price's growth is still fitting the normal distribution. 
+
+Oh maybe not.
+
+I wrote a program that see if the price continully growth has anything to do with the next day's stock price. the result
+is yes. as the price climing in the last n days, the probability of increase at day n+1 is increasing. but not always. 
+if when n=8 the result will decrease a little bit then the inc/dec will grow after 4 days later.
