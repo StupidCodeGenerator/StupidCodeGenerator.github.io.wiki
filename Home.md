@@ -1,13 +1,7 @@
-About the Github wiki
+此处为wiki笔记
 
-I use evernote for most of my life. But there're alot of disadvantage using it.
+我一直使用Evernote做笔记，但是Evernote有自己的问题。第一就是在Linux设备上没有太好的解决方案。然后是不支持Markdown，并且估计将来也不会一直免费。
 
-1. the Evernote will not be free soon.
-2. It's running slow on my old laptop.
-3. I wanna use git.
+image测试
 
-So I think if I had already put my blog on Github, why don't put my note on Github too?
-the Github support a wonderful wiki page, and it's flexable using any kind of os and any kind of device and it's really fast.
-
-So I will start using GitWiki as my default note. And I will only use evernote on my phone and it's main function is to 
-scan my paper note.
+![img](image/RaiseFall_and_CurrentPriceFitPrice.png)
