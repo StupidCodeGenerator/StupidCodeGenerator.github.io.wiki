@@ -1,9 +1,10 @@
-此处为wiki笔记
+﻿此处为wiki笔记
 
-我一直使用Evernote做笔记，但是Evernote有自己的问题。第一就是在Linux设备上没有太好的解决方案。然后是不支持Markdown，并且估计将来也不会一直免费。
+我一直使用Evernote做笔记，但是Evernote有自己的问题。第一就是在Linux设备上没有太好的解决方案。
+然后是不支持Markdown，并且估计将来也不会一直免费。
 
-image路径：https://raw.githubusercontent.com/wiki/StupidCodeGenerator/StupidCodeGenerator.github.io/image/
+Git 的好处是, 哪都有, 不管啥设备, 弄一个Git还是比较容易的事儿.
 
-image测试
+而且也不像印象笔记那么卡.
 
-![img](https://raw.githubusercontent.com/wiki/StupidCodeGenerator/StupidCodeGenerator.github.io/image/RaiseFall_and_CurrentPriceFitPrice.png)
+不过印象笔记装手机上随手记点东西, 偶尔扫描个纸条啥的很管用, 暂时不扔.
